@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  text-align: center;
+  color:rgb(0, 0, 0);
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.overlay {
+  background: url("bg.jpg") no-repeat center center/cover;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  opacity: 0.6;
+  z-index: -1;
+}
+
+.content {
+  padding: 20px;
+}
+
+h1, h2, p {
+  margin: 20px 0;
+}
+
+.gift {
+  width: 250px;
+  max-width: 80%;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.gift:hover {
+  transform: scale(1.05);
+}
+
+.videos video {
+  width: 100%;
+  max-width: 500px;
+  margin: 10px 0;
+  border-radius: 15px;
+}
+
+.arrow {
+  font-size: 2rem;
+  margin: 20px 0;
+  animation: bounce 1.5s infinite;
+}
+
+.hint {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.signature {
+  margin-top: 50px;
+  text-align: left;
+  font-weight: bold;
+  color: #5f0000;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(10px); }
+}
+
+@media (max-width: 768px) {
+  h1, h2 {
+    font-size: 1.5rem;
+  }
+  .hint {
+    font-size: 1rem;
+  }
+}
